@@ -1,0 +1,5 @@
+{
+  "name": "service-guard-themes",
+  "owner": { "name": "Service Guard" },
+  "plugins": [{ "name": "service-guard-skyline", "source": "./" }]
+}
