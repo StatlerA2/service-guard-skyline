@@ -19,5 +19,3 @@ claude plugin install service-guard-skyline --marketplace StatlerA2/service-guar
 Answer `y` to add the marketplace, then choose the **user** scope so the theme loads in every session.
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `StatlerA2/service-guard-skyline`, then Add plugin.
-
-This repository is private: installing needs a GitHub credential for github.com on your computer (an SSH key, or `gh auth login` then `gh auth setup-git`).
